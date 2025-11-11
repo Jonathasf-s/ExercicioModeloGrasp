@@ -16,7 +16,8 @@ public class Pedido {
         }
     }
 
-    // Calcula o total somando todos os subtotais
+    //a
+
     public double calcularTotal() {
         double total = 0;
         for (int i = 0; i < quantidadeItens; i++) {
@@ -25,7 +26,7 @@ public class Pedido {
         return total;
     }
 
-    // Exibe todos os itens do pedido
+
     public void mostrarItens() {
         System.out.println("=coisasa no carrinho=");
         for (int i = 0; i < quantidadeItens; i++) {
