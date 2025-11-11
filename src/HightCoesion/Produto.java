@@ -1,6 +1,6 @@
 package HightCoesion;
 
-// a
+//este é um modelo de Hight Coesion tem baixo acoplamento e cada classe so tem 1 funçao.
 
 public class Produto {
 

@@ -2,7 +2,7 @@ package HightCoesion;
 
 public class Main {
     public static void main(String[] args) {
-//a
+
         Produto p1 = new Produto("goiaba", 3.0);
         Produto p2 = new Produto("Abacaxi", 12.0);
 

@@ -16,7 +16,7 @@ public class Pedido {
         }
     }
 
-    //a
+
 
     public double calcularTotal() {
         double total = 0;
